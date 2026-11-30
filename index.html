@@ -1896,6 +1896,8 @@ const clickActions = {
 
   'tab': function(d){ S.ui.tab = d.tab; refresh(); window.scrollTo(0, 0); },
 
+  'home-urg': function(d){ S.ui.homeUrg = d.urg || 'urgent'; refresh(); },
+
   'm-prev': function(){ S.ui.month = shiftMonth(S.ui.month, -1); refresh(); },
   'm-next': function(){ S.ui.month = shiftMonth(S.ui.month, 1); refresh(); },
 
